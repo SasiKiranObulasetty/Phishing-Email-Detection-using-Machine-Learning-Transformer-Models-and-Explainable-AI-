@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Training checkpoints & downloaded model caches
+results/
+logs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
